@@ -1,0 +1,1160 @@
+{
+ "models/01_03_crc_test_problem.py": {
+  "source": "notebooks/01.03-Running-Pyomo-on-the-Notre-Dame-CRC-Cluster.ipynb",
+  "kind": "executed",
+  "note": "The code is in a text cell of the notebook; it was copied and run with cbc instead of ipopt.",
+  "expected": {
+   "objective": 0.85,
+   "x": [
+    0.0,
+    0.15,
+    0.85
+   ]
+  }
+ },
+ "models/02_01_exercises.py": {
+  "source": "notebooks/02.01-Production-Models-with-Linear-Constraints.ipynb",
+  "kind": "derived",
+  "note": "Closed form: labour B limits X to 50 units; the profit per unit is 120 - 2 * wage; labour A limits Y.",
+  "expected": {
+   "profit_demand_50": 2000,
+   "profit_demand_60": 2000.0,
+   "break_even_wage_b": 60.0,
+   "value_of_labor_for_y": {
+    "laborA": 30,
+    "laborB": 0
+   }
+  }
+ },
+ "models/02_01_production_models.py": {
+  "source": "notebooks/02.01-Production-Models-with-Linear-Constraints.ipynb",
+  "kind": "executed",
+  "expected": {
+   "product_x": 1600.0,
+   "product_y": 2400.0,
+   "mixed": 2600.0,
+   "x": 20.0,
+   "y": 60.0
+  }
+ },
+ "models/02_02_production_model_sensitivity_analysis.py": {
+  "source": "notebooks/02.02-Production-Model-Sensitivity-Analysis.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 2600.0,
+   "dual": {
+    "demand": 0.0,
+    "laborA": 20.0,
+    "laborB": 10.0
+   },
+   "slack": {
+    "demand": 20.0,
+    "laborA": 0.0,
+    "laborB": 0.0
+   }
+  }
+ },
+ "models/02_03_linear_blending_problem.py": {
+  "source": "notebooks/02.03-Linear-Blending-Problem.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 27.625,
+   "x": {
+    "A": 37.5,
+    "B": 62.5,
+    "W": 0.0
+   }
+  }
+ },
+ "models/02_04_mixture_design_cold_weather_fuel.py": {
+  "source": "notebooks/02.04-Mixture-Design-Cold-Weather-Fuel.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 17.48178543436185,
+   "mole_fraction": {
+    "ethanol": 0.0,
+    "methanol": 0.0,
+    "isopropyl alcohol": 0.0,
+    "acetone": 0.42816379,
+    "xylene": 0.57183621,
+    "toluene": 0.0
+   },
+   "volume_fraction": {
+    "ethanol": 0.0,
+    "methanol": 0.0,
+    "isopropyl alcohol": 0.0,
+    "acetone": 0.3116947976591681,
+    "xylene": 0.6883052023408319,
+    "toluene": 0.0
+   }
+  }
+ },
+ "models/02_05_exercises.py": {
+  "source": "notebooks/02.05-Gasoline-Blending.ipynb",
+  "kind": "derived",
+  "note": "The notebook has no solution of the exercises. scipy.optimize.linprog, with all four combinations of the alternative streams enumerated; purchase price = profit of one more gallon + cost.",
+  "rtol": 1e-05,
+  "expected": {
+   "midgrade": 104994.99999999994,
+   "regulation": 44493.624614809094,
+   "alternatives": 63791.1557833332,
+   "alternatives_chosen": [
+    "LSR",
+    "Reformate LB"
+   ],
+   "all_exercises": 64353.86182901828,
+   "purchase_price": {
+    "Butane": 0.85,
+    "LSR": 2.321598266561341,
+    "Isomerate": 2.412147575308336,
+    "Reformate": 3.1794171947447465,
+    "Reformate LB": 3.0061932109019835,
+    "FCC Naphtha": 2.8910257780822577,
+    "Alkylate": 3.227613134185958
+   }
+  }
+ },
+ "models/02_05_gasoline_blending.py": {
+  "source": "notebooks/02.05-Gasoline-Blending.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 100424.99954999995,
+   "volume": 234999.99949999998
+  }
+ },
+ "models/02_06_model_predictive_control_double_integrator.py": {
+  "source": "notebooks/02.06-Model-Predictive-Control-of-a-Double-Integrator.ipynb",
+  "kind": "executed",
+  "note": "The optimal control is not unique, so the objectives of the open-loop problems are compared: the two single problems and all 196 initial conditions of the control policy (null = infeasible).",
+  "expected": {
+   "horizon_5": 3.125,
+   "horizon_10": 3.8912999999999998,
+   "feasible_points": 196,
+   "policy_objectives": [
+    3.7,
+    3.3208333359999997,
+    2.944166664,
+    2.5675,
+    2.2024999999999997,
+    1.8725,
+    1.5525,
+    1.2358333378000002,
+    1.0391666622,
+    0.8425000000000001,
+    0.7775,
+    0.8674999999999999,
+    0.98,
+    1.0999999999999999,
+    3.281666664,
+    2.905,
+    2.575,
+    2.245,
+    1.9283333378,
+    1.6116666622000002,
+    1.295,
+    0.9783333378000001,
+    0.7816666640000001,
+    0.615,
+    0.705,
+    0.7949999999999999,
+    0.915,
+    1.065,
+    2.9475000000000002,
+    2.620833336,
+    2.3041666640000003,
+    1.9875,
+    1.6708333378,
+    1.3541666622,
+    1.0375,
+    0.7208333378,
+    0.52416666622,
+    0.5425,
+    0.6325,
+    0.7375,
+    0.8875,
+    1.0375,
+    2.6799999999999997,
+    2.363333336,
+    2.0466666622000003,
+    1.73,
+    1.4133333378000001,
+    1.0966666622,
+    0.78,
+    0.516666664,
+    0.38000000000000006,
+    0.4700000000000001,
+    0.56,
+    0.7100000000000001,
+    0.8600000000000001,
+    1.07,
+    2.4225,
+    2.1058333378,
+    1.7891666622,
+    1.4725000000000001,
+    1.1675,
+    0.9008333378,
+    0.6441666622000001,
+    0.38750000000000007,
+    0.3075,
+    0.39749999999999996,
+    0.5325,
+    0.6975,
+    0.9075,
+    1.1524999999999999,
+    2.165,
+    1.8483333366,
+    1.5550000000000002,
+    1.2850000000000001,
+    1.0283333378,
+    0.7716666622000001,
+    0.5150000000000001,
+    0.25833333498000005,
+    0.23500000000000004,
+    0.35500000000000004,
+    0.535,
+    0.7683333366,
+    1.025,
+    1.2816666622000001,
+    1.9425,
+    1.6724999999999999,
+    1.4125,
+    1.1558333378,
+    0.8991666622000001,
+    0.6425000000000001,
+    0.3858333378,
+    0.12916666502000007,
+    0.17750000000000002,
+    0.3841666634,
+    0.6408333378,
+    0.8975000000000001,
+    1.1541666622,
+    1.4108333378,
+    1.796666664,
+    1.54,
+    1.2833333378,
+    1.0266666622,
+    0.77,
+    0.5133333378,
+    0.256666664,
+    6.661338e-17,
+    0.256666664,
+    0.5133333378,
+    0.77,
+    1.0266666622,
+    1.2833333378,
+    1.54,
+    1.6675,
+    1.4108333378,
+    1.1541666622,
+    0.8975000000000001,
+    0.6408333378,
+    0.3841666634,
+    0.17750000000000002,
+    0.12916666502000007,
+    0.3858333378,
+    0.6425000000000001,
+    0.8991666622000001,
+    1.1558333378,
+    1.4125,
+    1.6724999999999999,
+    1.538333336,
+    1.2816666622000001,
+    1.025,
+    0.7683333366,
+    0.535,
+    0.35500000000000004,
+    0.23500000000000004,
+    0.25833333498000005,
+    0.5150000000000001,
+    0.7716666622000001,
+    1.0283333378,
+    1.2850000000000001,
+    1.5550000000000002,
+    1.8483333366,
+    1.409166664,
+    1.1524999999999999,
+    0.9075,
+    0.6975,
+    0.5325,
+    0.39749999999999996,
+    0.3075,
+    0.38750000000000007,
+    0.6441666622000001,
+    0.9008333378,
+    1.1675,
+    1.4725000000000001,
+    1.7891666622,
+    2.1058333378,
+    1.2799999999999998,
+    1.07,
+    0.8600000000000001,
+    0.7100000000000001,
+    0.56,
+    0.4700000000000001,
+    0.38000000000000006,
+    0.516666664,
+    0.78,
+    1.0966666622,
+    1.4133333378000001,
+    1.73,
+    2.0466666622000003,
+    2.363333336,
+    1.2325,
+    1.0375,
+    0.8875,
+    0.7375,
+    0.6325,
+    0.5425,
+    0.52416666622,
+    0.7208333378,
+    1.0375,
+    1.3541666622,
+    1.6708333378,
+    1.9875,
+    2.3041666640000003,
+    2.620833336,
+    1.2149999999999999,
+    1.065,
+    0.915,
+    0.7949999999999999,
+    0.705,
+    0.615,
+    0.7816666640000001,
+    0.9783333378000001,
+    1.295,
+    1.6116666622000002,
+    1.9283333378,
+    2.245,
+    2.575,
+    2.905
+   ]
+  }
+ },
+ "models/02_07_exercise_disjunctive.py": {
+  "source": "notebooks/02.07-Non-Continuous-Objective.ipynb",
+  "kind": "derived",
+  "note": "The notebook has no solution of the exercise. One LP per combination of bonuses, solved with scipy; the value equals that of the notebook's big-M model.",
+  "expected": {
+   "objective": 7500.0
+  }
+ },
+ "models/02_07_non_continuous_objective.py": {
+  "source": "notebooks/02.07-Non-Continuous-Objective.ipynb",
+  "kind": "executed",
+  "expected": {
+   "without_bonus": 5150.0,
+   "with_bonus": 7500.0,
+   "y": 80.0,
+   "z": 50.0
+  }
+ },
+ "models/03_01_exercise_move_supply.py": {
+  "source": "notebooks/03.01-Transportation-Networks.ipynb",
+  "kind": "derived",
+  "note": "The notebook has no solution of the exercise; solved with scipy.optimize.linprog.",
+  "expected": {
+   "objective": 1700.0,
+   "saving": 5.0
+  }
+ },
+ "models/03_01_transportation_networks.py": {
+  "source": "notebooks/03.01-Transportation-Networks.ipynb",
+  "kind": "executed",
+  "note": "The code uses supplies of 600 and 650 tons, the table in the text 550 and 700. Both were run; the second run needs one extra line that replaces Supply.",
+  "expected": {
+   "objective": 1705.0,
+   "shipments": {
+    "Arn": {
+     "Lon": 0.0,
+     "Ber": 175.0,
+     "Maa": 225.0,
+     "Ams": 0.0,
+     "Utr": 200.0,
+     "Hag": 0.0
+    },
+    "Gou": {
+     "Lon": 125.0,
+     "Ber": 0.0,
+     "Maa": 0.0,
+     "Ams": 250.0,
+     "Utr": 25.0,
+     "Hag": 200.0
+    }
+   },
+   "margin_source": {
+    "Arn": -0.2,
+    "Gou": 0.0
+   },
+   "margin_customer": {
+    "Lon": 2.5,
+    "Ber": 2.7,
+    "Maa": 1.8,
+    "Ams": 1.0,
+    "Utr": 1.0,
+    "Hag": 0.8
+   },
+   "objective_text_supply": 1715.0
+  }
+ },
+ "models/04_01_introduction_to_disjunctive_programming.py": {
+  "source": "notebooks/04.01-Introduction_to_Disjunctive_Programming.ipynb",
+  "kind": "executed",
+  "note": "Components A and B give the same cost in the hull model, so only objectives are compared.",
+  "expected": {
+   "without_compatibility": 2.9999999699999997,
+   "big_m": 3.5,
+   "hull": 3.5
+  }
+ },
+ "models/04_02_machine_bottleneck.py": {
+  "source": "notebooks/04.02-Machine-Bottleneck.ipynb",
+  "kind": "executed",
+  "expected": {
+   "step_1": 8.0,
+   "step_2": 12.0,
+   "step_3": 30.0,
+   "step_4": 16.0
+  }
+ },
+ "models/04_02_machine_bottleneck_gdp.py": {
+  "source": "notebooks/04.02-Machine-Bottleneck.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 16.0
+  }
+ },
+ "models/04_02_machine_bottleneck_multiple_machines.py": {
+  "source": "notebooks/04.02-Machine-Bottleneck.ipynb",
+  "kind": "executed",
+  "expected": {
+   "big_m": -15.0,
+   "disjunctive": -15.0
+  }
+ },
+ "models/04_03_exercise_task_specific_cleanout.py": {
+  "source": "notebooks/04.03-Job-Shop-Scheduling.ipynb",
+  "kind": "derived",
+  "note": "Exercise without data or solution; the cleaning times are chosen for this port. OR-Tools CP-SAT in units of half an hour.",
+  "expected": {
+   "objective": 34.5
+  }
+ },
+ "models/04_03_job_shop_la19.py": {
+  "source": "notebooks/04.03-Job-Shop-Scheduling.ipynb",
+  "kind": "derived",
+  "note": "The notebook solves LA19 on the NEOS server and does not print the makespan. Both values were proven optimal with OR-Tools CP-SAT on the data of the notebook; 842 is also the known optimum of LA19.",
+  "expected": {
+   "objective": 842,
+   "zero_wait": 1482
+  }
+ },
+ "models/04_03_job_shop_scheduling.py": {
+  "source": "notebooks/04.03-Job-Shop-Scheduling.ipynb",
+  "kind": "executed",
+  "expected": {
+   "paper": 97.0,
+   "A": 11.5,
+   "B": 5.5,
+   "C": 9.5,
+   "4A": 26.5,
+   "ABC": 15.0,
+   "2A2B2C": 28.0,
+   "2A2B2C_clean": 30.5,
+   "2A2B2C_clean_zero_wait": 32.0
+  }
+ },
+ "models/04_04_exercise_longest_run.py": {
+  "source": "notebooks/04.04-Maintenance-Planning.ipynb",
+  "kind": "derived",
+  "note": "Exercise without solution; N = 20 is chosen for this port. Dynamic programming over (day, length of the run).",
+  "expected": {
+   "objective": 41.39624587331894
+  }
+ },
+ "models/04_04_maintenance_planning.py": {
+  "source": "notebooks/04.04-Maintenance-Planning.ipynb",
+  "kind": "executed",
+  "note": "The daily profits are random in the notebook; one draw (seed 0) is stored in data/ and used on both sides.",
+  "expected": {
+   "big_m": 41.92584963802906,
+   "hull": 41.92584963802906,
+   "ramp": 39.53508979050002,
+   "ramp_spacing": 38.54510789090708
+  }
+ },
+ "models/04_05_state_task_networks.py": {
+  "source": "notebooks/04.05-Scheduling-Multipurpose-Batch-Processes-using-State-Task_Networks.ipynb",
+  "kind": "executed",
+  "note": "The notebook solves only the second data set (horizon 16); the first one (horizon 10) was run with the same cells.",
+  "expected": {
+   "horizon_10": 2037.6667000000002,
+   "value_10": 2051.6667,
+   "cost_10": 14.0,
+   "horizon_16": 4870.3333,
+   "value_16": 4893.3333,
+   "cost_16": 23.0
+  }
+ },
+ "models/04_06_unit_commitment.py": {
+  "source": "notebooks/04.06-Unit-Commitment.ipynb",
+  "kind": "executed",
+  "note": "Demand and costs are random in the notebook; one draw (seed 0) is stored in data/ and used on both sides. The disjunctive model of the notebook has a bug: its Disjunct rules return a constraint instead of attaching it, so the disjuncts are empty and the result is too low (537.42 on this data). The reference run attaches the constraints and uses binary_indicator_var, since Pyomo dropped the implicit conversion.",
+  "expected": {
+   "semicontinuous": 791.0930425106195,
+   "hull": 791.0930425106195
+  }
+ },
+ "models/05_01_response_first_order_system.py": {
+  "source": "notebooks/05.01-Response-of-a-First-Order-System-to-Step-and-Square-Wave-Inputs.ipynb",
+  "kind": "executed",
+  "note": "scipy simulation of the notebook, compared every third time unit; the simulations of the inputs that vary with time use tighter integrator tolerances and 301 output points.",
+  "rtol": 1e-05,
+  "atol": 1e-05,
+  "expected": {
+   "constant": [
+    4.0,
+    4.632121043406818,
+    4.864661921388344,
+    4.9502113219937804,
+    4.981683539411784,
+    4.993261467405619,
+    4.997521184603158,
+    4.9990880552776975,
+    4.999664751666189,
+    4.999876425207025,
+    4.999954219594789
+   ],
+   "sine": [
+    0.0,
+    2.9522489325715755,
+    -3.0927675816815188,
+    3.308430392326325,
+    -3.4510518313014598,
+    3.524940147295675,
+    -3.5282598494641615,
+    3.460962248796119,
+    -3.3243934232643144,
+    3.1212868428501714,
+    -2.8557076849504925
+   ],
+   "step_down": [
+    0.0,
+    4.751064658160742,
+    4.987606239116671,
+    4.99937207707683,
+    0.6891082550933165,
+    0.034308680224451035,
+    0.001708128607946411,
+    8.50427157849714e-05,
+    4.234027504977139e-06,
+    2.1079981686180616e-07,
+    1.0495104894064573e-08
+   ],
+   "step_up": [
+    0.0,
+    0.0,
+    0.0,
+    1.0873902540215562e-05,
+    4.3108610238357725,
+    4.965689790263478,
+    4.998291795242133,
+    4.999914953492937,
+    4.99999576578374,
+    4.999999789190782,
+    4.9999999895044756
+   ],
+   "square_wave": [
+    0.0,
+    4.73025941298201,
+    -1.3191012213490223,
+    -4.8162624443253055,
+    3.6499564208266135,
+    4.559858393884329,
+    -4.503237431377986,
+    1.3304039802674998,
+    4.8168251755560885,
+    -3.649928404087702,
+    -4.559856999012307
+   ]
+  }
+ },
+ "models/05_02_exothermic_cstr.py": {
+  "source": "notebooks/05.02-Exothermic-CSTR.ipynb",
+  "kind": "executed",
+  "note": "scipy simulation of the notebook with tighter tolerances and 101 output points, compared every minute.",
+  "rtol": 0.0001,
+  "expected": {
+   "Tc_290": {
+    "cA": [
+     0.5,
+     0.7118205866563945,
+     0.8645043568309229,
+     0.9217840214845057,
+     0.9417494596575816,
+     0.9485464915999432,
+     0.9508402950188243,
+     0.9516118351958885,
+     0.9518710271487365,
+     0.9519580599568829,
+     0.9519872792463925
+    ],
+    "T": [
+     350.0,
+     318.5834251318683,
+     312.7349187994876,
+     312.4730613158253,
+     312.5677258521645,
+     312.62075211616093,
+     312.64119077576817,
+     312.64838577652336,
+     312.6508433436926,
+     312.6516736489033,
+     312.65195304121346
+    ]
+   },
+   "Tc_300": {
+    "cA": [
+     0.5,
+     0.5043130328001164,
+     0.5579764519093631,
+     0.711020779748236,
+     0.8189899501980797,
+     0.8622777317643691,
+     0.8753500536179202,
+     0.8780495293890884,
+     0.8780940893942895,
+     0.877792394601255,
+     0.8776057594357802
+    ],
+    "T": [
+     350.0,
+     349.3917645360123,
+     342.6188646810622,
+     328.7083009887964,
+     324.16528863536104,
+     323.833790060004,
+     324.11859887319685,
+     324.32754054103015,
+     324.42069233656605,
+     324.45167057961214,
+     324.4589487841239
+    ]
+   },
+   "Tc_304.4": {
+    "cA": [
+     0.5,
+     0.041326688277009846,
+     0.24529752462946386,
+     0.4212703495638652,
+     0.3084736361559802,
+     0.1482084232721522,
+     0.35557830915714456,
+     0.4581030986630264,
+     0.06000150172074192,
+     0.2704601331738384,
+     0.4345022896985931
+    ],
+    "T": [
+     350.0,
+     397.39125172216364,
+     361.3973740944492,
+     351.1837427171748,
+     381.25971956389725,
+     371.59297677166956,
+     353.9797815371535,
+     352.75916580913184,
+     389.80243761730344,
+     359.41557308644883,
+     350.9099502596074
+    ]
+   },
+   "Tc_305": {
+    "cA": [
+     0.5,
+     0.0443569867835454,
+     0.23074464706014416,
+     0.06010287570453669,
+     0.19176017896716252,
+     0.24080051705830427,
+     0.1510297833202743,
+     0.2808882916867016,
+     0.10988351283363212,
+     0.2770599333579883,
+     0.07140819088220193
+    ],
+    "T": [
+     350.0,
+     396.0120246940787,
+     363.98500499727413,
+     404.4797674164575,
+     367.199551930394,
+     373.70407620306867,
+     371.68836426912463,
+     364.7432861644753,
+     377.88727707572,
+     362.3913158136384,
+     386.47031276523006
+    ]
+   }
+  }
+ },
+ "models/05_03_heat_conduction_cylindrical.py": {
+  "source": "notebooks/05.03-Heat_Conduction_in_Various_Geometries.ipynb",
+  "kind": "executed",
+  "note": "With CENTRAL differences the condition dT/dr = 0 at r = 0 acts on a derivative that is not linked to T, so the notebook's model has 50 degrees of freedom and its result depends on the solver. The reference run adds T[t,0] = T[t,1].",
+  "atol": 1e-05,
+  "expected": {
+   "T": [
+    [
+     0.0,
+     -2.865243781958583e-24,
+     -4.915524829064202e-24,
+     -5.020235070179618e-24,
+     -3.1573621306055447e-24,
+     0.0
+    ],
+    [
+     0.8022053087848334,
+     0.8122775230749969,
+     0.84402433181333,
+     0.891345095961708,
+     0.9463454379082882,
+     1.0
+    ],
+    [
+     0.9753093781705878,
+     0.9765758415672376,
+     0.9805595164238036,
+     0.9864768600322114,
+     0.9933299621033221,
+     1.0
+    ],
+    [
+     0.9969234002905565,
+     0.997081212432892,
+     0.9975776094660701,
+     0.998314949571877,
+     0.9991688828393546,
+     1.0
+    ],
+    [
+     0.9996166391287681,
+     0.999636303371607,
+     0.9996981571143211,
+     0.9997900336585174,
+     0.9998964383349797,
+     1.0
+    ],
+    [
+     0.9999522311742144,
+     0.999954681444602,
+     0.9999623887535163,
+     0.9999738370649195,
+     0.9999870956597159,
+     1.0
+    ]
+   ]
+  }
+ },
+ "models/05_03_heat_conduction_planar.py": {
+  "source": "notebooks/05.03-Heat_Conduction_in_Various_Geometries.ipynb",
+  "kind": "executed",
+  "note": "The diagnostics calls of the notebook need another idaes version and are left out.",
+  "atol": 1e-05,
+  "expected": {
+   "T": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.4922012779387866,
+     0.5190914006200655,
+     0.5922535203943993,
+     0.7046524738301013,
+     0.8452744467831989,
+     1.0
+    ],
+    [
+     0.8016571322837199,
+     0.8122928821444378,
+     0.8411117904567432,
+     0.885128372430933,
+     0.9399053828219452,
+     1.0
+    ],
+    [
+     0.9226629803118449,
+     0.9268102517817898,
+     0.9380476085114423,
+     0.9552105610986319,
+     0.9765687314253566,
+     1.0
+    ],
+    [
+     0.9698453002543062,
+     0.9714623751782814,
+     0.9758439659459559,
+     0.9825360224679693,
+     0.9908638476548242,
+     1.0
+    ],
+    [
+     0.9882422946886639,
+     0.9888728130026272,
+     0.9905812516045948,
+     0.9931905705231263,
+     0.996437696683741,
+     1.0
+    ]
+   ]
+  }
+ },
+ "models/05_03_heat_conduction_spherical.py": {
+  "source": "notebooks/05.03-Heat_Conduction_in_Various_Geometries.ipynb",
+  "kind": "executed",
+  "note": "The model of the notebook leaves T at r = 0 undetermined (see the cylinder); the reference run adds T[t,0] = T[t,1]. The other temperatures do not depend on it.",
+  "atol": 1e-05,
+  "expected": {
+   "T": [
+    [
+     0.0,
+     -1.8095739122333883e-19,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.9284098697638226,
+     0.9327254589755722,
+     0.9455134792785931,
+     0.9636257125095071,
+     0.9831207583932259,
+     1.0
+    ],
+    [
+     0.9974102473324807,
+     0.9975673203198344,
+     0.9980319159034423,
+     0.9986879399031345,
+     0.9993918251864248,
+     1.0
+    ],
+    [
+     0.9999065204779243,
+     0.9999121902507825,
+     0.9999289604202161,
+     0.9999526402798183,
+     0.9999780475623006,
+     1.0
+    ],
+    [
+     0.9999966257865354,
+     0.9999968304412455,
+     0.9999974357731031,
+     0.9999982905154018,
+     0.9999992076103111,
+     1.0
+    ],
+    [
+     0.9999998782052351,
+     0.9999998855924002,
+     0.9999999074423074,
+     0.9999999382948714,
+     0.9999999713980999,
+     1.0
+    ]
+   ]
+  }
+ },
+ "models/05_04_transport_polymer_membrane.py": {
+  "source": "notebooks/05.04-Diffusion_Adsorption_in_Polymers.ipynb",
+  "kind": "executed",
+  "atol": 1e-08,
+  "expected": {
+   "physical": [
+    [
+     0.0025,
+     -1.7815863873500505e-19,
+     -1.695583018628728e-17,
+     -2.730439506535029e-17,
+     -3.399901381999616e-17
+    ],
+    [
+     0.002499999999999999,
+     0.0018007161661890987,
+     0.0011051062941124855,
+     0.0004298780213165578,
+     2.6433496015386614e-05
+    ],
+    [
+     0.0025,
+     0.0024999995893786884,
+     0.002499999247099997,
+     0.002499999023846506,
+     0.0024999989515367108
+    ]
+   ],
+   "scaled": [
+    [
+     5.0,
+     -9.240546985881792e-32,
+     1.4469827645062804e-31,
+     1.5713256165407813e-31,
+     -2.508971593871519e-31,
+     2.1343544681114788e-26
+    ],
+    [
+     5.0,
+     3.2095273802976703,
+     1.6663654941150814,
+     0.6007842629041287,
+     0.13205013503588306,
+     0.03876678226545814
+    ],
+    [
+     5.0,
+     3.718546679601389,
+     2.5282102188418243,
+     1.5229350878533898,
+     0.8246324163659651,
+     0.5845429733618842
+    ],
+    [
+     5.0,
+     4.011416908230016,
+     3.0987915632266088,
+     2.3421738334192512,
+     1.8353218257041914,
+     1.6670850192887872
+    ],
+    [
+     5.0,
+     4.284423010333465,
+     3.635362898390477,
+     3.11434604731674,
+     2.778711628749508,
+     2.6702184400575746
+    ],
+    [
+     5.0,
+     4.508178912796847,
+     4.06575463053355,
+     3.715302024460714,
+     3.4926206720403132,
+     3.421221992368534
+    ]
+   ]
+  }
+ },
+ "models/06_01_cstr_maximum_concentration.py": {
+  "source": "notebooks/06.01-Unconstrained-Scalar-Optimization.ipynb",
+  "kind": "executed",
+  "rtol": 1e-05,
+  "expected": {
+   "cB_explicit": 0.954915028125263,
+   "q_explicit": 8.944271964904416,
+   "objective": 0.9549150281377387,
+   "q": 8.944272002876568
+  }
+ },
+ "models/06_02_batch_maximum_concentration.py": {
+  "source": "notebooks/06.02-Maximizing-Concentration-of-an-Intermediate-in-a-Batch-Reactor.ipynb",
+  "kind": "executed",
+  "rtol": 1e-05,
+  "expected": {
+   "objective": 1.3374805810221078,
+   "tf": 4.023594178375688
+  }
+ },
+ "models/06_03_path_planning_car.py": {
+  "source": "notebooks/06.03-Path-Planning-for-a-Simple-Car.ipynb",
+  "kind": "executed",
+  "note": "Local optima. From the default start the notebook's fixed-time model stops at 3.0543; the reference is the best of 100 random ipopt starts of the same model. The free-time model of the notebook divides by the wheel base although lengths are already scaled with it; free_time_rescaled was run without that division.",
+  "rtol": 1e-05,
+  "expected": {
+   "fixed_time": 0.8817567017019441,
+   "free_time": 50.092197563654764,
+   "tf": 37.56914844409924,
+   "free_time_rescaled": 27.045883837413605,
+   "tf_rescaled": 20.28441309307816
+  }
+ },
+ "models/06_04_soft_landing_feasibility.py": {
+  "source": "notebooks/06.04-Soft-Landing-Apollo-11-on-the-Moon.ipynb",
+  "kind": "executed",
+  "expected": {
+   "final_height": 0,
+   "fuel_soft": 8328.933114754103,
+   "fuel_realistic": 31592.504918032788
+  }
+ },
+ "models/06_04_soft_landing_minimum_fuel.py": {
+  "source": "notebooks/06.04-Soft-Landing-Apollo-11-on-the-Moon.ipynb",
+  "kind": "executed",
+  "note": "The notebook fixes dh/dtau, the speed on the scaled time axis, to the initial speed in m/s, so the module effectively starts at 1520/T m/s. The port keeps this condition.",
+  "rtol": 1e-05,
+  "expected": {
+   "constant_mass": {
+    "fuel": 4170.282163723058,
+    "landing_time": 518.0496099210943
+   },
+   "variable_mass": {
+    "fuel": 3407.156845241839,
+    "landing_time": 476.83123045685426,
+    "final_mass": 11695.843123344526
+   }
+  }
+ },
+ "models/06_05_apollo_11_ascent.py": {
+  "source": "notebooks/06.05-Launching-Apollo-11-from-the-Moon.ipynb",
+  "kind": "executed",
+  "note": "ipopt 3.13 fails from the notebook's default start; the reference run starts from simple profiles and T = 500. The result equals the output stored in the notebook (481.2801 s), whose indirect method gives 481.2039 s.",
+  "rtol": 0.0001,
+  "expected": {
+   "objective": 481.2800616637531,
+   "alpha": [
+    1.2147812575668413,
+    1.1978383115967721,
+    1.1792890786934436,
+    1.1589088720934235,
+    1.1364315402273715,
+    1.1115428738311242,
+    1.08386971564458,
+    1.0529665411562759,
+    1.0183040979446962,
+    0.9792532338331643,
+    0.9350677559758235,
+    0.8848759547902367,
+    0.8276765437258468,
+    0.7623532417532675,
+    0.6877358028205702,
+    0.6027182648971491,
+    0.5064681141006022,
+    0.3987554702061181,
+    0.2803424252411391,
+    0.1533087070944858,
+    0.021114175522962922,
+    -0.11181622887696044,
+    -0.24091665695086,
+    -0.36235366276753095,
+    -0.4735929831436311,
+    -0.5734862661349647,
+    -0.6619922045783837,
+    -0.7397896816776198,
+    -0.8079287605836835,
+    -0.8675759517494511
+   ]
+  }
+ },
+ "models/07_01_bootstrap.py": {
+  "source": "notebooks/07.01-Parameter-Estimation-Catalytic-Reactor.ipynb",
+  "kind": "derived",
+  "note": "The notebook draws the resamples without a seed and fits them with a simplex search that stops early. 100 resamples were drawn once with its code and fitted with scipy.optimize.least_squares and its residual function.",
+  "rtol": 1e-05,
+  "atol": 1e-12,
+  "expected": {
+   "sum_of_squares": 9.007592432642527e-07,
+   "n": {
+    "mean": 0.6650002999047363,
+    "std": 0.09025624762858898
+   },
+   "lnk0": {
+    "mean": 14.281207862740674,
+    "std": 2.3703091498086883
+   },
+   "ERTr": {
+    "mean": 35.137874767298534,
+    "std": 3.1100067164182255
+   }
+  }
+ },
+ "models/07_01_parameter_estimation_catalytic_reactor.py": {
+  "source": "notebooks/07.01-Parameter-Estimation-Catalytic-Reactor.ipynb",
+  "kind": "executed",
+  "note": "The objective is multiplied by 1e8 in the reference run; without scaling it is of the order of 1e-8 and ipopt stops after three correct digits.",
+  "rtol": 1e-05,
+  "atol": 1e-12,
+  "expected": {
+   "fit_1": {
+    "n": 0.6509352689281577,
+    "lnk0": 13.650160849983395,
+    "ERTr": 34.21497192589707,
+    "sum_of_squares": 1.0855059162460277e-08
+   },
+   "fit_2": {
+    "n": 0.651397391112744,
+    "lnk0": 14.696555733369172,
+    "ERTr": 35.40070705435055,
+    "sum_of_squares": 1.0780913411911644e-08
+   },
+   "fit_3": {
+    "n": 1.0,
+    "lnk0": 23.011369470099773,
+    "ERTr": 44.58703286433777,
+    "sum_of_squares": 1.646471711297876e-08
+   }
+  }
+ },
+ "models/08_03_option_pricing.py": {
+  "source": "notebooks/08.03-Binomial-Model-for-Pricing-Options.ipynb",
+  "kind": "executed",
+  "note": "Drift, volatility and stock price are the numbers printed in the notebook; its price file has been extended since then.",
+  "expected": {
+   "european_call": 4.1472992,
+   "european_put": 26.59594,
+   "american_put": 27.307728
+  }
+ },
+ "models/08_04_mad_portfolio.py": {
+  "source": "notebooks/08.04-MAD-Portfolio-Optimization.ipynb",
+  "kind": "executed",
+  "note": "The code of the notebook was run on the synthetic prices in data/, not on its historical prices.",
+  "atol": 1e-05,
+  "expected": {
+   "objective": 0.005128087864997348,
+   "w": {
+    "S01": 0.0,
+    "S02": 0.23973623,
+    "S03": 0.0,
+    "S04": 0.068723425,
+    "S05": 0.0,
+    "S06": 0.0080883811,
+    "S07": 0.095983505,
+    "S08": 0.10120468,
+    "S09": 0.3562578,
+    "S10": 0.13000599,
+    "S11": 0.0,
+    "S12": 0.0
+   }
+  }
+ },
+ "models/08_05_fixed_cash_flow.py": {
+  "source": "notebooks/08.05-Real-Options.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 67590.238
+  }
+ },
+ "models/08_05_simplico_gold_mine.py": {
+  "source": "notebooks/08.05-Real-Options.ipynb",
+  "kind": "executed",
+  "expected": {
+   "lease": 24.074547,
+   "enhanced": 27.021683,
+   "with_option": 24.633143
+  }
+ },
+ "models/08_05_tree_farm.py": {
+  "source": "notebooks/08.05-Real-Options.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 23.133131
+  }
+ }
+}
